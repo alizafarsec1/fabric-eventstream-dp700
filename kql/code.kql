@@ -1,0 +1,3 @@
+// Use 'take' to view a sample number of records in the table and check the data.
+e005_temperature
+| take 100
