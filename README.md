@@ -1,5 +1,6 @@
 # Fabric Real-Time Telemetry Pipeline (DP-700 Lab)
 
+![Real-Time Telemetry Pipeline Flowchart](assets/Real-Time%20Telemetry%20Pipeline%20Flowchart.png)
 End-to-end real-time telemetry ingestion, stream transformation, and KQL
 querying lab built with **Microsoft Fabric Real-Time Intelligence** for
 **DP-700 (Fabric Data Engineer)** preparation and portfolio
